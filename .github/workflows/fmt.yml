@@ -3,7 +3,7 @@ name: "fmt"
 on: workflow_dispatch
 jobs:
   disabled:
-    runs-on: ubuntu-latest
+    runs-on: blacksmith-4vcpu-ubuntu-2404
     if: false
     steps:
       - run: echo "disabled"
